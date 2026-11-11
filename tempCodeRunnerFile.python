@@ -1,2 +1,12 @@
-a = 2
-print(a == 2)
+from pydantic import BaseModel, Field
+
+class Aluno(BaseModel):
+
+    nome : str
+    nota : float = Field(ge=0.0, le=10.0)
+    # greater than (maior ou igual do que)
+    # lesser than (menor ou igual do que)
+
+andre = Aluno('andre', 8)
+
+luiz = Aluno('Luiz', 18)
