@@ -9,3 +9,7 @@ def somar(num1, num2):
 
 resultado = somar(numero1, numero2)
 print(resultado)
+
+
+
+# para teste
